@@ -1,0 +1,268 @@
+{
+  "format": "specialty-op-public-handoff-v1",
+  "source_project": "专病专项op系统v2.0",
+  "coverage": 43,
+  "unarchived": 28,
+  "archived": 15,
+  "source_chat_bodies_included": false,
+  "records": [
+    {
+      "card": "01",
+      "archived": false,
+      "running_snapshot": "inProgress",
+      "updated_at_cst": "2026-11-25T15:32:34+08:00"
+    },
+    {
+      "card": "02",
+      "archived": false,
+      "running_snapshot": "failed",
+      "updated_at_cst": "2026-11-25T14:40:38+08:00"
+    },
+    {
+      "card": "03",
+      "archived": false,
+      "running_snapshot": "inProgress",
+      "updated_at_cst": "2026-11-24T20:42:49+08:00"
+    },
+    {
+      "card": "04",
+      "archived": false,
+      "running_snapshot": "failed",
+      "updated_at_cst": "2026-11-24T20:42:45+08:00"
+    },
+    {
+      "card": "05",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-11-24T18:18:41+08:00"
+    },
+    {
+      "card": "06",
+      "archived": false,
+      "running_snapshot": "failed",
+      "updated_at_cst": "2026-11-24T18:18:16+08:00"
+    },
+    {
+      "card": "07",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-11-24T17:56:12+08:00"
+    },
+    {
+      "card": "08",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-11-16T11:18:46+08:00"
+    },
+    {
+      "card": "09",
+      "archived": false,
+      "running_snapshot": "interrupted",
+      "updated_at_cst": "2026-10-27T13:40:24+08:00"
+    },
+    {
+      "card": "10",
+      "archived": false,
+      "running_snapshot": "interrupted",
+      "updated_at_cst": "2026-10-27T13:40:21+08:00"
+    },
+    {
+      "card": "11",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-10-27T13:40:14+08:00"
+    },
+    {
+      "card": "12",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-10-27T13:38:29+08:00"
+    },
+    {
+      "card": "13",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-10-27T13:08:39+08:00"
+    },
+    {
+      "card": "14",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-10-19T12:02:43+08:00"
+    },
+    {
+      "card": "15",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-10-12T12:37:39+08:00"
+    },
+    {
+      "card": "16",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-10-08T14:44:48+08:00"
+    },
+    {
+      "card": "17",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-22T11:58:15+08:00"
+    },
+    {
+      "card": "18",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-22T11:52:09+08:00"
+    },
+    {
+      "card": "19",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-22T11:44:36+08:00"
+    },
+    {
+      "card": "20",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-18T12:59:59+08:00"
+    },
+    {
+      "card": "21",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-18T12:54:56+08:00"
+    },
+    {
+      "card": "22",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-18T12:48:14+08:00"
+    },
+    {
+      "card": "23",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-17T16:51:55+08:00"
+    },
+    {
+      "card": "24",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-17T16:48:38+08:00"
+    },
+    {
+      "card": "25",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-16T20:10:57+08:00"
+    },
+    {
+      "card": "26",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-16T20:02:18+08:00"
+    },
+    {
+      "card": "27",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-16T19:31:01+08:00"
+    },
+    {
+      "card": "28",
+      "archived": false,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T12:47:47+08:00"
+    },
+    {
+      "card": "29",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-10-28T14:16:48+08:00"
+    },
+    {
+      "card": "30",
+      "archived": true,
+      "running_snapshot": "failed",
+      "updated_at_cst": "2026-09-17T13:08:55+08:00"
+    },
+    {
+      "card": "31",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-17T12:14:33+08:00"
+    },
+    {
+      "card": "32",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-16T12:52:44+08:00"
+    },
+    {
+      "card": "33",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-16T12:13:08+08:00"
+    },
+    {
+      "card": "34",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T15:37:23+08:00"
+    },
+    {
+      "card": "35",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T15:36:45+08:00"
+    },
+    {
+      "card": "36",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T14:46:56+08:00"
+    },
+    {
+      "card": "37",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T14:24:08+08:00"
+    },
+    {
+      "card": "38",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T11:39:30+08:00"
+    },
+    {
+      "card": "39",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T11:05:23+08:00"
+    },
+    {
+      "card": "40",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T11:04:39+08:00"
+    },
+    {
+      "card": "41",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T00:53:36+08:00"
+    },
+    {
+      "card": "42",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T00:19:13+08:00"
+    },
+    {
+      "card": "43",
+      "archived": true,
+      "running_snapshot": "completed",
+      "updated_at_cst": "2026-09-15T00:02:41+08:00"
+    }
+  ]
+}
