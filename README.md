@@ -11,6 +11,7 @@
 
 ## 规范与历史参考
 
+- 写产品需求文档：[PRD 制作规范](PRD-GUIDE.md)（写法、排版和验收清单）
 - 父级规范：[AGENTS](references/work/AGENTS.md) · [DESIGN_SYSTEM](references/work/DESIGN_SYSTEM.md)
 - 项目规范：[AGENTS](references/project/AGENTS.md) · [DESIGN_SYSTEM](references/project/DESIGN_SYSTEM.md)
 - 11 月 24 日参考：[OPG](references/2026-11-24/OPG.md) · [OPH](references/2026-11-24/OPH.md) · [OPD](references/2026-11-24/OPD.md) · [慢病小程序](references/2026-11-24/MINI.md)
